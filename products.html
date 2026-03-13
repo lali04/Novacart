@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaCart • Products</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html" aria-label="NovaCart Home">
+          <span class="brand-mark" aria-hidden="true">NC</span>
+          <span class="brand-name">NovaCart</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link is-active" href="products.html">Products</a>
+          <a class="nav-link nav-cart" href="cart.html" aria-label="Cart">
+            <span class="cart-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M6.2 6.5h15l-1.6 8.2a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 3.5H2.8"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9.2 20a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2ZM17.2 20a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            Cart
+            <span class="cart-badge" data-cart-count aria-label="Cart item count">0</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-head section">
+        <div class="container reveal">
+          <h1 class="page-title">All Products</h1>
+          <p class="page-subtitle">Browse the catalog and add items to your cart.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="toolbar reveal">
+            <div class="toolbar-left">
+              <span class="pill" data-product-count>0 items</span>
+            </div>
+            <div class="toolbar-right">
+              <label class="sr-only" for="search">Search products</label>
+              <input id="search" class="input" type="search" placeholder="Search products…" data-search />
+            </div>
+          </div>
+
+          <div class="products-grid" data-products aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span data-year></span> NovaCart.</p>
+        <a class="link" href="cart.html">Go to cart →</a>
+      </div>
+    </footer>
+    
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
+

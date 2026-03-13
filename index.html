@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaCart • Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html" aria-label="NovaCart Home">
+          <span class="brand-mark" aria-hidden="true" style="font-size: 1.4rem;">NC</span>
+          <span class="brand-name" >NovaCart</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a class="nav-link is-active" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Products</a>
+          <a class="nav-link nav-cart" href="cart.html" aria-label="Cart">
+            <span class="cart-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M6.2 6.5h15l-1.6 8.2a2 2 0 0 1-2 1.6H8.2a2 2 0 0 1-2-1.6L4.5 3.5H2.8"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9.2 20a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2ZM17.2 20a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            Cart
+            <span class="cart-badge" data-cart-count aria-label="Cart item count">0</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid reveal">
+          <div class="hero-copy">
+            <p class="eyebrow" style="font-size: 1.25rem;">Smart picks. Great prices.</p>
+            <h1 class="hero-title">Shop everyday essentials with a modern experience.</h1>
+            <p class="hero-subtitle">
+              Shop the Item within a minute.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="products.html">Browse Products</a>
+              <a class="btn btn-ghost" href="cart.html">View Cart</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat">
+                <div class="stat-value">24×7</div>
+                <div class="stat-label">Support</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">Secure</div>
+                <div class="stat-label">Checkout</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">Fast</div>
+                <div class="stat-label">Delivery</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-hidden="true">
+            <div class="hero-card-inner">
+              <div class="hero-art"></div>
+              <div class="hero-mini">
+                <div class="mini-line w-70"></div>
+                <div class="mini-line w-55"></div>
+                <div class="mini-line w-85"></div>
+              </div>
+              <div class="hero-pill">New arrivals</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <div>
+              <h2 class="section-title">Featured Products</h2>
+              <p class="section-subtitle">Hand-picked items to get you started.</p>
+            </div>
+            <a class="link" href="products.html">See all →</a>
+          </div>
+
+          <div class="products-grid" data-products data-limit="6" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span data-year></span> NovaCart</p>
+        <a class="link" href="products.html">Shop now</a>
+      </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
+
